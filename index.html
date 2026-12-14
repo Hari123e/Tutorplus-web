@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Bindu's Academy — classes, homework and fees on any phone</title>
+  <meta name="description" content="Join live classes, send homework as photos, check attendance and pay fees. Bindu's Academy works on iPhone, Android and computers.">
+  <meta name="theme-color" content="#1e3a8a">
+  <meta property="og:title" content="Bindu's Academy">
+  <meta property="og:description" content="Your tuition classes, homework and fees in one place — on iPhone, Android and computers.">
+  <meta property="og:image" content="assets/classroom.jpg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/icon-32.png">
+  <link rel="apple-touch-icon" href="assets/icon-180.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body class="landing">
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav">
+    <div class="wrap nav-in">
+      <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="34" height="34"><span>Bindu's Academy</span></a>
+      <nav class="nav-links" aria-label="Page">
+        <a href="#students">Students</a>
+        <a href="#tutors">Tutors</a>
+        <a href="#install">Install</a>
+      </nav>
+      <a class="btn btn-primary btn-sm" href="app.html"><span>Open web app</span></a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <h1>Your tuition classes, homework and fees. One place, any phone.</h1>
+          <p class="lead">Bindu's Academy now runs in your browser. Join the live class, send homework as photos, check attendance and pay fees — on iPhone, Android or a laptop.</p>
+
+          <form class="join" id="join" autocomplete="off">
+            <label for="code">Have an academy code from your tutor?</label>
+            <div class="join-row">
+              <input id="code" name="code" type="text" inputmode="text" autocapitalize="characters" spellcheck="false" maxlength="40" placeholder="BND1A2B3">
+              <button class="btn btn-primary" type="submit"><span>Open my classroom</span></button>
+            </div>
+          </form>
+          <div class="hero-links">
+            <a href="app.html">Already joined? Sign in</a>
+            <a href="#" id="apk-hero" hidden>Get the Android app</a>
+          </div>
+        </div>
+
+        <div class="hero-visual" aria-hidden="true">
+          <img src="assets/classroom.jpg" alt="" width="1400" height="782">
+          <div class="float-card">
+            <p class="fc-when"><i class="pulse-dot"></i>Today · 5:00 – 6:00 PM</p>
+            <strong>Class 10 · Maths</strong>
+            <span>Quadratic equations — factorisation</span>
+            <b class="fc-btn">Join class</b>
+          </div>
+        </div>
+      </div>
+      <svg class="hero-pulse" viewBox="0 0 1200 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 24 H420 L440 8 L470 36 L496 14 L512 24 H1200"/></svg>
+    </section>
+
+    <section class="block" id="students">
+      <div class="wrap split">
+        <div class="split-head">
+          <h2>Everything a student needs, on one screen</h2>
+          <p class="lead">Sign in once with Google. Your classes, homework and fees are already there — the same data as the Android app.</p>
+        </div>
+        <ul class="features">
+          <li>
+            <span class="ficon"><svg viewBox="0 0 24 24"><path d="M3 6h12v12H3zM15 10l6-3v10l-6-3"/></svg></span>
+            <div><h3>Join live class in one tap</h3><p>Today’s timing, topic and class link sit on your home screen. The Join button is ready on class days, and cancellations show up with the reason.</p></div>
+          </li>
+          <li>
+            <span class="ficon"><svg viewBox="0 0 24 24"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4"/></svg></span>
+            <div><h3>See your attendance</h3><p>A monthly calendar marks present, late, absent and excused days, with your overall percentage.</p></div>
+          </li>
+          <li>
+            <span class="ficon"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3v13H4zM12 17a4 4 0 100-8 4 4 0 000 8z"/></svg></span>
+            <div><h3>Send homework as photos</h3><p>Snap your notebook, add a note and send. Photos are shrunk automatically so they upload fast. Your tutor’s remark comes back to the same screen.</p></div>
+          </li>
+          <li>
+            <span class="ficon"><svg viewBox="0 0 24 24"><path d="M3 7h16a2 2 0 012 2v9a2 2 0 01-2 2H5a2 2 0 01-2-2zM3 7l12-3v3M17 14h2"/></svg></span>
+            <div><h3>Pay fees with UPI</h3><p>See what is due, copy the UPI ID or open your UPI app, then send the payment proof so your tutor can mark it paid.</p></div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block band" id="tutors">
+      <div class="wrap split">
+        <div class="split-head">
+          <h2>Tutors: review and reply from any device</h2>
+          <p class="lead">Keep managing batches, students, attendance and fees in the Android app. The web dashboard picks them up after Sync Now.</p>
+        </div>
+        <ul class="tutor-list">
+          <li><h3>Check homework</h3><p>See each student’s answer and photos, add a remark, and mark it reviewed or send it back for revision. The student is notified.</p></li>
+          <li><h3>Verify payments</h3><p>Open the proof screenshot next to the amount and month, then approve it or ask the student to recheck.</p></li>
+          <li><h3>Send announcements</h3><p>Message everyone, one batch or one student — class moved, test tomorrow, fee reminder.</p></li>
+          <li><h3>Share your academy code</h3><p>Copy the join code or send it on WhatsApp with a link that opens the right screen.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="block" id="start">
+      <div class="wrap">
+        <h2 class="center">Start in three steps</h2>
+        <ol class="steps3">
+          <li><span class="n">1</span><h3>Open the web app</h3><p>No download needed. Use Safari on iPhone, Chrome on Android, or any browser on a computer.</p></li>
+          <li><span class="n">2</span><h3>Sign in with Google</h3><p>Use the same Google account as the Android app and your data is already waiting.</p></li>
+          <li><span class="n">3</span><h3>Enter your academy code</h3><p>New students type the code from their tutor once. After that, the classroom opens by itself.</p></li>
+        </ol>
+        <p class="center"><a class="btn btn-primary" href="app.html"><span>Open web app</span></a></p>
+      </div>
+    </section>
+
+    <section class="block alt" id="install">
+      <div class="wrap">
+        <h2 class="center">Keep it on your home screen</h2>
+        <p class="lead center">The website behaves like an app once you add it. Pick your device.</p>
+        <div class="devices">
+          <article class="device" data-device="ios">
+            <h3>iPhone and iPad</h3>
+            <ol>
+              <li>Open this site in <strong>Safari</strong>.</li>
+              <li>Tap the <strong>Share</strong> button.</li>
+              <li>Choose <strong>Add to Home Screen</strong>.</li>
+            </ol>
+          </article>
+          <article class="device" data-device="android">
+            <h3>Android</h3>
+            <ol>
+              <li>Open the site in <strong>Chrome</strong>, tap ⋮, then <strong>Install app</strong>.</li>
+              <li>Or install the native app from the APK link below.</li>
+            </ol>
+            <a class="btn btn-secondary btn-sm" id="apk-card" href="#" hidden><span>Download Android app (APK)</span></a>
+          </article>
+          <article class="device" data-device="desktop">
+            <h3>Laptop and desktop</h3>
+            <ol>
+              <li>Open the site in any modern browser.</li>
+              <li>Sign in with Google. Nothing to install.</li>
+            </ol>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot-in">
+      <a class="brand" href="index.html"><img src="assets/logo.png" alt="" width="28" height="28"><span>Bindu's Academy</span></a>
+      <div class="foot-links">
+        <a href="app.html">Web app</a>
+        <a href="#" id="apk-foot" hidden>Android app</a>
+        <a href="#" id="mail-foot" hidden>Contact</a>
+      </div>
+      <p class="muted small">Sign-in uses Google. Your classroom data is only visible to you and your tutor.</p>
+    </div>
+  </footer>
+
+  <script type="module">
+    import { CONFIG } from './js/config.js';
+    const apk = CONFIG.apkUrl && /^https?:\/\//.test(CONFIG.apkUrl) ? CONFIG.apkUrl : '';
+    for (const id of ['apk-hero', 'apk-card', 'apk-foot']) {
+      const el = document.getElementById(id);
+      if (el && apk) { el.href = apk; el.hidden = false; }
+    }
+    if (CONFIG.contactEmail) { const m = document.getElementById('mail-foot'); m.href = 'mailto:' + CONFIG.contactEmail; m.hidden = false; }
+
+    document.getElementById('join').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const code = document.getElementById('code').value.trim().toUpperCase().replace(/[^A-Z0-9_-]/g, '');
+      location.href = 'app.html' + (code ? '?code=' + encodeURIComponent(code) : '');
+    });
+    document.getElementById('code').addEventListener('input', (e) => { e.target.value = e.target.value.toUpperCase(); });
+
+    // Highlight the install steps for the device the visitor is on.
+    const ua = navigator.userAgent;
+    const kind = /iPhone|iPad|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1) ? 'ios' : /Android/.test(ua) ? 'android' : 'desktop';
+    document.querySelector(`.device[data-device="${kind}"]`)?.classList.add('mine');
+
+    if ('serviceWorker' in navigator && (location.protocol === 'https:' || location.hostname === 'localhost')) {
+      navigator.serviceWorker.register('sw.js').catch(() => {});
+    }
+  </script>
+</body>
+</html>
